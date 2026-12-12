@@ -1,5 +1,7 @@
 # GitHub MCP Server
 
+![Project banner](./assets/banner.svg)
+
 A real, working **Model Context Protocol (MCP)** server that connects an AI client (OpenCode) to the **GitHub REST API**.  
 It lets an AI assistant authenticate as a GitHub user, list repositories, read files, and create/update files in GitHub repos — through safe, structured MCP tools.
 
